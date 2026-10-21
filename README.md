@@ -1,6 +1,6 @@
 # AI Presentation Builders Index
 
-[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Index)
+[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Start-Here)
 
 A curated collection of tools, agents, and assistants for generating presentations and decks with AI. Scope is focused on open / self-hosted / agent-driven builders. SaaS-only utilities are out of scope for now.
 
